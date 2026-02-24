@@ -73,3 +73,21 @@ interface g0/0.20
 ip access-group 120 in
 ```
 
+## 📸 Captures d’écran
+### 1️⃣ Topologie réseau
+![Topologie réseau](topologie.png)
+
+### 2️⃣ Configuration switch
+![VLAN Switch](vlan_topology.png)
+![TRUNK Switch](trunk_interfaces.png)
+
+### 3️⃣ Configuration Routeur
+![Router Config](router_interfaces.png)
+![Router ARP](router_arp.png)
+![DHCP Config](dhcp_config.png)
+![ACL Config](acl_config.png)
+
+
+## 💾 Fichiers inclus
+- `VLAN, Router-on-a-Stick, DHCP & ACL Lab.pkt` (Packet Tracer)
+
